@@ -14,27 +14,21 @@
   <a href="https://klayvermartins.vercel.app"><img alt="Página inicial do meu portfólio" src="assets/portfolio.jpg" width="800"></a>
 </p>
 
-## Tecnologias
+## Projeto em destaque
 
-**Web e mobile**
+### Catálogo Déf Silk
 
-![TypeScript](https://img.shields.io/badge/TypeScript-18181b?style=flat-square&logo=typescript)
-![JavaScript](https://img.shields.io/badge/JavaScript-18181b?style=flat-square&logo=javascript)
-![React](https://img.shields.io/badge/React-18181b?style=flat-square&logo=react)
-![React Native](https://img.shields.io/badge/React_Native-18181b?style=flat-square&logo=react)
-![Next.js](https://img.shields.io/badge/Next.js-18181b?style=flat-square&logo=nextdotjs)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-18181b?style=flat-square&logo=tailwindcss)
-![Zod](https://img.shields.io/badge/Zod-18181b?style=flat-square&logo=zod)
+Catálogo de embalagens personalizadas, com painel de administração e orçamentos online. Está em produção.
 
-**Também uso em projetos pessoais**
+- **Loja:** busca, categorias, carrinho e envio do pedido pelo WhatsApp.
+- **Orçamentos:** versões, link público para o cliente aceitar ou recusar e PDF.
+- **API:** REST em módulos, com JWT, refresh token rotativo, proteção CSRF e limite de tentativas no login.
 
-![Node.js](https://img.shields.io/badge/Node.js-18181b?style=flat-square&logo=nodedotjs)
-![NestJS](https://img.shields.io/badge/NestJS-18181b?style=flat-square&logo=nestjs)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18181b?style=flat-square&logo=postgresql)
-![Prisma](https://img.shields.io/badge/Prisma-18181b?style=flat-square&logo=prisma)
-![Docker](https://img.shields.io/badge/Docker-18181b?style=flat-square&logo=docker)
+`Next.js` `React` `TypeScript` `Node.js` `Express` `Prisma` `PostgreSQL`
 
-## Projetos de estudo
+[Ver site](https://defsilkembalagens.vercel.app) · [Código do front-end](https://github.com/klayver-dev/front-catalogo-defsilk) · [Código da API](https://github.com/klayver-dev/back-catalogo-defsilk)
+
+## Outros projetos
 
 <table>
   <tr>
@@ -61,3 +55,24 @@
     </td>
   </tr>
 </table>
+
+## Tecnologias
+
+**Front-end e mobile**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-18181b?style=flat-square&logo=typescript)
+![JavaScript](https://img.shields.io/badge/JavaScript-18181b?style=flat-square&logo=javascript)
+![React](https://img.shields.io/badge/React-18181b?style=flat-square&logo=react)
+![React Native](https://img.shields.io/badge/React_Native-18181b?style=flat-square&logo=react)
+![Next.js](https://img.shields.io/badge/Next.js-18181b?style=flat-square&logo=nextdotjs)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-18181b?style=flat-square&logo=tailwindcss)
+![Zod](https://img.shields.io/badge/Zod-18181b?style=flat-square&logo=zod)
+
+**Back-end e infraestrutura**
+
+![Node.js](https://img.shields.io/badge/Node.js-18181b?style=flat-square&logo=nodedotjs)
+![Express](https://img.shields.io/badge/Express-18181b?style=flat-square&logo=express)
+![NestJS](https://img.shields.io/badge/NestJS-18181b?style=flat-square&logo=nestjs)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18181b?style=flat-square&logo=postgresql)
+![Prisma](https://img.shields.io/badge/Prisma-18181b?style=flat-square&logo=prisma)
+![Docker](https://img.shields.io/badge/Docker-18181b?style=flat-square&logo=docker)
