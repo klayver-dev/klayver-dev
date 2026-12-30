@@ -1,19 +1,63 @@
-# Olá, eu sou o Klayver 👋
+<h1 align="center">Klayver Martins</h1>
 
-Desenvolvedor **Full Stack e Mobile**. Hoje desenvolvo aplicações web e mobile na Lippaus e curso Ciências da Computação.
+<p align="center">
+  <strong>Desenvolvedor Full Stack e Mobile</strong><br>
+  Hoje desenvolvo aplicações web e mobile na Lippaus e curso Ciências da Computação.
+</p>
 
-[Portfólio](https://klayvermartins.vercel.app) · [LinkedIn](https://www.linkedin.com/in/klayver-paula-martins/)
+<p align="center">
+  <a href="https://klayvermartins.vercel.app"><img alt="Portfólio" src="https://img.shields.io/badge/Portfólio-18181b?style=for-the-badge&logo=vercel&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/klayver-paula-martins/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
+</p>
 
-## Com o que trabalho
+<p align="center">
+  <a href="https://klayvermartins.vercel.app"><img alt="Página inicial do meu portfólio" src="assets/portfolio.jpg" width="800"></a>
+</p>
 
-**Web e mobile:** TypeScript, React, Next.js, React Native, Tailwind CSS, Zod
+## Tecnologias
 
-**Em projetos pessoais, também uso:** Node.js, NestJS, PostgreSQL, Prisma, Docker
+**Web e mobile**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-18181b?style=flat-square&logo=typescript)
+![JavaScript](https://img.shields.io/badge/JavaScript-18181b?style=flat-square&logo=javascript)
+![React](https://img.shields.io/badge/React-18181b?style=flat-square&logo=react)
+![React Native](https://img.shields.io/badge/React_Native-18181b?style=flat-square&logo=react)
+![Next.js](https://img.shields.io/badge/Next.js-18181b?style=flat-square&logo=nextdotjs)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-18181b?style=flat-square&logo=tailwindcss)
+![Zod](https://img.shields.io/badge/Zod-18181b?style=flat-square&logo=zod)
+
+**Também uso em projetos pessoais**
+
+![Node.js](https://img.shields.io/badge/Node.js-18181b?style=flat-square&logo=nodedotjs)
+![NestJS](https://img.shields.io/badge/NestJS-18181b?style=flat-square&logo=nestjs)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18181b?style=flat-square&logo=postgresql)
+![Prisma](https://img.shields.io/badge/Prisma-18181b?style=flat-square&logo=prisma)
+![Docker](https://img.shields.io/badge/Docker-18181b?style=flat-square&logo=docker)
 
 ## Projetos de estudo
 
-| Projeto | O que é | Feito com |
-| --- | --- | --- |
-| [Dev Store](https://github.com/klayver-dev/devstore) | Loja virtual com vitrine, busca e carrinho ([ver site](https://devstore-web.vercel.app)) | Next.js, TypeScript, Cypress |
-| [Ordem dos Livros](https://github.com/klayver-dev/ordem-dos-livros) | A ordem de leitura de séries e sagas ([ver site](https://ordem-dos-livros-br.vercel.app)) | SvelteKit, Tailwind CSS |
-| [Kino](https://github.com/klayver-dev/kino) | Catálogo de filmes com a API do TMDB ([ver site](https://kino-psi.vercel.app)) | Next.js, TypeScript |
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://devstore-web.vercel.app"><img alt="Vitrine da Dev Store" src="assets/dev-store.jpg"></a>
+      <h3>Dev Store</h3>
+      <p>Loja virtual de demonstração, com vitrine, busca e carrinho.</p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>Cypress</code></p>
+      <p><a href="https://devstore-web.vercel.app">Ver site</a> · <a href="https://github.com/klayver-dev/devstore">Código</a></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://ordem-dos-livros-br.vercel.app"><img alt="Página inicial do Ordem dos Livros" src="assets/ordem-dos-livros.jpg"></a>
+      <h3>Ordem dos Livros</h3>
+      <p>A ordem de leitura de séries de livros, com páginas de autores.</p>
+      <p><code>SvelteKit</code> <code>Tailwind CSS</code></p>
+      <p><a href="https://ordem-dos-livros-br.vercel.app">Ver site</a> · <a href="https://github.com/klayver-dev/ordem-dos-livros">Código</a></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://kino-psi.vercel.app"><img alt="Filme em destaque no Kino" src="assets/kino.jpg"></a>
+      <h3>Kino</h3>
+      <p>Catálogo de filmes, com elenco e detalhes, usando a API do TMDB.</p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code></p>
+      <p><a href="https://kino-psi.vercel.app">Ver site</a> · <a href="https://github.com/klayver-dev/kino">Código</a></p>
+    </td>
+  </tr>
+</table>
